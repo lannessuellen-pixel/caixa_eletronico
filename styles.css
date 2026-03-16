@@ -1,0 +1,43 @@
+* {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    background-color: rgb(128, 4, 4);
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(213, 216, 219);
+
+}
+
+h1 {
+    margin-top: 200px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 18px;
+    border-radius: 5px;
+    background-color: rgb(182, 35, 35);
+    width: fit-content;
+    padding: 10px;
+    margin-bottom: 20px;
+
+}
+
+input {
+    background-color: rgb(213, 216, 219);
+    width: 200px;
+    padding: 8px;
+    border-radius: 5px;
+    color: black;
+}
+
+input,
+button {
+    display: block;
+    margin-bottom: 10px;
+}
+
+button {
+    width: fit-content;
+    background-color: rgb(148, 17, 17);
+}
